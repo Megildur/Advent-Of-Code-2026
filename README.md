@@ -53,7 +53,7 @@ Advent-Of-Code-2026/
 | 01 | Day 1 | ⭐ | ⭐ | [`day1.py`](Day1/day1.py) |
 | 02 | Day 2 | ⭐ | ⭐ | [`day2.py`](Day2/day2.py) |
 | 03 | Day 3 | ⭐ | ⭐ | [`day3.py`](Day3/day3.py) |
-| 04 | Day 4: Perilous Pier | ⭐ | ⭐ | [`day4.py`](Day4/day4.py) |
+| 04 | Day 4 | ⭐ | ⭐ | [`day4.py`](Day4/day4.py) |
 | 05 | Day 5 | ⭐ | ⭐ | [`day5.py`](Day5/day5.py) |
 | 06 | Day 6 | ⬜ | ⬜ | [`day6.py`](Day6/day6.py) |
 | 07 | Day 7 | ⬜ | ⬜ | [`day7.py`](Day7/day7.py) |
