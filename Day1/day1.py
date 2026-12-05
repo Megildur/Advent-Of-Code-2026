@@ -23,7 +23,7 @@ def solve(raw_input: str) -> dict[str, tuple[list[tuple[int, int]], int]]:
 
 
 if __name__ == "__main__":
-    puzzle_input = Path("day1_1input.txt").read_text(encoding="utf-8")
+    puzzle_input = Path("day1_input.txt").read_text(encoding="utf-8")
     results = solve(puzzle_input)
 
     for label, (items, product) in results.items():
