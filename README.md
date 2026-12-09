@@ -56,7 +56,7 @@ Advent-Of-Code-2026/
 | 04 | Day 4 | ⭐ | ⭐ | [`day4.py`](Day4/day4.py) |
 | 05 | Day 5 | ⭐ | ⭐ | [`day5.py`](Day5/day5.py) |
 | 06 | Day 6 | ⭐ | ⭐ | [`day6.py`](Day6/day6.py) |
-| 07 | Day 7 | ⬜ | ⬜ | [`day7.py`](Day7/day7.py) |
+| 07 | Day 7 | ⭐ | ⭐ | [`day7.py`](Day7/day7.py) |
 | 08 | Day 8 | ⬜ | ⬜ | [`day8.py`](Day8/day8.py) |
 | 09 | Day 9 | ⬜ | ⬜ | [`day9.py`](Day9/day9.py) |
 | 10 | Day 10 | ⬜ | ⬜ | [`day10.py`](Day10/day10.py) |
