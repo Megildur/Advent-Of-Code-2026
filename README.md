@@ -4,46 +4,34 @@ Python solutions for [Advent of Code 2026](https://adventofcode.com/2026) by [@M
 
 ## 📂 Repository Structure
 
-Each day is organized into its own directory containing the Python solution script and puzzle input:
+Each day is organized into its own directory containing the Python solution script. Puzzle inputs aren't included (see [Running Solutions](#-running-solutions)):
 
 ```text
 Advent-Of-Code-2026/
 ├── Day1/
-│   ├── day1.py
-│   └── day1_input.txt
+│   └── day1.py
 ├── Day2/
-│   ├── day2.py
-│   └── day2_input.txt
+│   └── day2.py
 ├── Day3/
-│   ├── day3.py
-│   └── day3_input.txt
+│   └── day3.py
 ├── Day4/
-│   ├── day4.py
-│   └── day4_input.txt
+│   └── day4.py
 ├── Day5/
-│   ├── day5.py
-│   └── day5_input.txt
+│   └── day5.py
 ├── Day6/
-│   ├── day6.py
-│   └── day6_input.txt
+│   └── day6.py
 ├── Day7/
-│   ├── day7.py
-│   └── day7_input.txt
+│   └── day7.py
 ├── Day8/
-│   ├── day8.py
-│   └── day8_input.txt
+│   └── day8.py
 ├── Day9/
-│   ├── day9.py
-│   └── day9_input.txt
+│   └── day9.py
 ├── Day10/
-│   ├── day10.py
-│   └── day10_input.txt
+│   └── day10.py
 ├── Day11/
-│   ├── day11.py
-│   └── day11_input.txt
+│   └── day11.py
 └── Day12/
-    ├── day12.py
-    └── day12_input.txt
+    └── day12.py
 ```
 
 ## ⭐ Progress
@@ -71,7 +59,9 @@ Advent-Of-Code-2026/
    cd Advent-Of-Code-2026
    ```
 
-2. Navigate to a specific day's directory and run the script with Python 3:
+2. Add your own puzzle input. Advent of Code asks that inputs not be shared, so they aren't in this repository: copy yours from the puzzle's page into `dayN_input.txt` in that day's folder (for example `Day1/day1_input.txt`). Files named like this are ignored by git.
+
+3. Navigate to that day's directory and run the script with Python 3:
    ```bash
    cd Day1
    python3 day1.py
