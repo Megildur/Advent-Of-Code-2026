@@ -8,23 +8,23 @@ Each day is organized into its own directory containing the Python solution scri
 
 ```text
 Advent-Of-Code-2026/
-├── Day1/
+├── Day01/
 │   └── day1.py
-├── Day2/
+├── Day02/
 │   └── day2.py
-├── Day3/
+├── Day03/
 │   └── day3.py
-├── Day4/
+├── Day04/
 │   └── day4.py
-├── Day5/
+├── Day05/
 │   └── day5.py
-├── Day6/
+├── Day06/
 │   └── day6.py
-├── Day7/
+├── Day07/
 │   └── day7.py
-├── Day8/
+├── Day08/
 │   └── day8.py
-├── Day9/
+├── Day09/
 │   └── day9.py
 ├── Day10/
 │   └── day10.py
@@ -38,15 +38,15 @@ Advent-Of-Code-2026/
 
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 | :---: | :--- | :---: | :---: | :---: |
-| 01 | Day 1 | ⭐ | ⭐ | [`day1.py`](Day1/day1.py) |
-| 02 | Day 2 | ⭐ | ⭐ | [`day2.py`](Day2/day2.py) |
-| 03 | Day 3 | ⭐ | ⭐ | [`day3.py`](Day3/day3.py) |
-| 04 | Day 4 | ⭐ | ⭐ | [`day4.py`](Day4/day4.py) |
-| 05 | Day 5 | ⭐ | ⭐ | [`day5.py`](Day5/day5.py) |
-| 06 | Day 6 | ⭐ | ⭐ | [`day6.py`](Day6/day6.py) |
-| 07 | Day 7 | ⭐ | ⭐ | [`day7.py`](Day7/day7.py) |
-| 08 | Day 8 | ⭐ | ⭐ | [`day8.py`](Day8/day8.py) |
-| 09 | Day 9 | ⭐ | ⭐ | [`day9.py`](Day9/day9.py) |
+| 01 | Day 1 | ⭐ | ⭐ | [`day1.py`](Day01/day1.py) |
+| 02 | Day 2 | ⭐ | ⭐ | [`day2.py`](Day02/day2.py) |
+| 03 | Day 3 | ⭐ | ⭐ | [`day3.py`](Day03/day3.py) |
+| 04 | Day 4 | ⭐ | ⭐ | [`day4.py`](Day04/day4.py) |
+| 05 | Day 5 | ⭐ | ⭐ | [`day5.py`](Day05/day5.py) |
+| 06 | Day 6 | ⭐ | ⭐ | [`day6.py`](Day06/day6.py) |
+| 07 | Day 7 | ⭐ | ⭐ | [`day7.py`](Day07/day7.py) |
+| 08 | Day 8 | ⭐ | ⭐ | [`day8.py`](Day08/day8.py) |
+| 09 | Day 9 | ⭐ | ⭐ | [`day9.py`](Day09/day9.py) |
 | 10 | Day 10 | ⭐ | ⭐ | [`day10.py`](Day10/day10.py) |
 | 11 | Day 11 | ⭐ | ⭐ | [`day11.py`](Day11/day11.py) |
 | 12 | Day 12 | ⭐ | ⭐ | [`day12.py`](Day12/day12.py) |
@@ -63,7 +63,7 @@ Advent-Of-Code-2026/
 
 3. Navigate to that day's directory and run the script with Python 3:
    ```bash
-   cd Day1
+   cd Day01
    python3 day1.py
    ```
 
