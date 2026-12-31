@@ -48,8 +48,8 @@ Advent-Of-Code-2026/
 | 08 | Day 8 | ⭐ | ⭐ | [`day8.py`](Day8/day8.py) |
 | 09 | Day 9 | ⭐ | ⭐ | [`day9.py`](Day9/day9.py) |
 | 10 | Day 10 | ⭐ | ⭐ | [`day10.py`](Day10/day10.py) |
-| 11 | Day 11 | ⬜ | ⬜ | [`day11.py`](Day11/day11.py) |
-| 12 | Day 12 | ⬜ | ⬜ | [`day12.py`](Day12/day12.py) |
+| 11 | Day 11 | ⭐ | ⭐ | [`day11.py`](Day11/day11.py) |
+| 12 | Day 12 | ⭐ | ⭐ | [`day12.py`](Day12/day12.py) |
 
 ## 🚀 Running Solutions
 
